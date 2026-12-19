@@ -1,0 +1,9 @@
+Email,Contains Free,Contains Offer,Contains Win,Spam
+Free iPhone offer,1,1,0,1
+Win a lottery,0,0,1,1
+Meeting tomorrow,0,0,0,0
+Project report attached,0,0,0,0
+Free gift for you,1,0,0,1
+Special discount offer,0,1,0,1
+Let's meet tomorrow,0,0,0,0
+Win free shopping,1,0,1,1
