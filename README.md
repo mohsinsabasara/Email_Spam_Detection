@@ -27,3 +27,7 @@ pip install streamlit pandas scikit-learn joblib
 Run:
 
 streamlit run Logistic.py
+
+
+## Live Stremlit URL : https://email-spam-detection-model.streamlit.app/
+
